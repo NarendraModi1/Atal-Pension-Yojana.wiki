@@ -15,9 +15,9 @@ The central authorities additionally co-contributes 50% of the overall contribut
 ## Benefits of Atal Pension Yojana
 
 The Atal Pension Yojana is a remarkable saving scheme for individuals and offers ample advantages at a time while a person’s income-earning potential is low. The savings made via this scheme enables humans to cope with the rising price of dwelling and lead a dignified existence even after retirement. Some of the benefits of APY are given below:
-●	The subscribers can increase their charges as in step with their desire and can look forward to big month-to-month pension amounts, ranging among Rs. One Thousand and Rs. Five Thousand, by means of making big contributions.
-●	Regular updates such as repute of contribution are provided to the subscribers through SMS signals and physical account statement.
-●	The account is portable and might be related to a bank account in order that the subscriber can operate it from everywhere inside the country.
-●	APY is a lower-priced scheme and is available at ultra-low-fee and funding can be as low as Rs. 42 in step with month, furnished the age at entry is 18 years.
-●	It is regulated by means of PFRDA with transparent investment norms. The money contributions made by using subscribers of APY are maintained safely.
-●	At the time of investment, individuals can declare income tax advantages of up to Rs. 1.5 lakh below phase 80C of the earnings tax act of 1961. Moreover, they can also avail of deductions of as much as Rs. 50,000 below phase 80CCD (1B).
+* The subscribers can increase their charges as in step with their desire and can look forward to big month-to-month pension amounts, ranging among Rs. One Thousand and Rs. Five Thousand, by means of making big contributions.
+* Regular updates such as repute of contribution are provided to the subscribers through SMS signals and physical account statement.
+* The account is portable and might be related to a bank account in order that the subscriber can operate it from everywhere inside the country.
+* APY is a lower-priced scheme and is available at ultra-low-fee and funding can be as low as Rs. 42 in step with month, furnished the age at entry is 18 years.
+* It is regulated by means of PFRDA with transparent investment norms. The money contributions made by using subscribers of APY are maintained safely.
+* At the time of investment, individuals can declare income tax advantages of up to Rs. 1.5 lakh below phase 80C of the earnings tax act of 1961. Moreover, they can also avail of deductions of as much as Rs. 50,000 below phase 80CCD (1B).
