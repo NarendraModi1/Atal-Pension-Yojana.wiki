@@ -1,12 +1,12 @@
 # Atal Pension Yojana
 
-Atal Pension Yojana (APY) is a pension scheme launched by the government of India for the gain of people, particularly the ones working within the unorganized quarter. The scheme was launched in 2015 and replaced the previously released government scheme, Swavalamban Yojana.
+[Atal Pension Yojana](https://www.wesupportnarendramodi.com/pradhan-mantri-yojana/atal-pension-yojana/) (APY) is a pension scheme launched by the government of India for the gain of people, particularly the ones working within the unorganized quarter. The scheme was launched in 2015 and replaced the previously released government scheme, Swavalamban Yojana.
 
 The underlying goal of this scheme is to offer social and monetary protection to people  of India via enabling them to make regular financial savings throughout their effective years. APY aims at supplying a minimum guaranteed monthly pension after the age of 60 years in different slabs viz. Rs. 1,000, Rs. 2,000, Rs. 3,000, Rs. 4,000 and Rs. 5,000. 
 
 Apart from workers inside the unorganized area for which the scheme is highly beneficial, employees from the non-public zone can also follow for APY to avail of its numerous advantages. The pension quantity will be fixed relying on the age of the subscriber and the contribution made by way of him or her.
 
-A subscriber’s partner is entitled to say the pension quantity under the [Atal Pension Yojana](https://www.wesupportnarendramodi.com/pradhan-mantri-yojana/atal-pension-yojana/) upon his or her death. The spouse has two options earlier, if a subscriber dies before completing the age of 60 years - to go out of the scheme and declare the complete pension amount or retain with the scheme for the final period.
+A subscriber’s partner is entitled to say the pension quantity under the Atal Pension Yojana upon his or her death. The spouse has two options earlier, if a subscriber dies before completing the age of 60 years - to go out of the scheme and declare the complete pension amount or retain with the scheme for the final period.
  
 In case of the loss of life of each subscriber and the partner, the collected pension amount may be claimed through the nominee. In accordance with the investment sample set by means of the government, the collected amount beneath APY is managed with the aid of the Pensions Funds Regulatory Authority of India (PFRDA).
 
